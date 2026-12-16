@@ -1,540 +1,573 @@
 <script src="js/auto_menu.js" xmlns="http://www.w3.org/1999/html"></script>
 <div class="container-fluid">
-    <div class="row">
-        <div class="menu col-xs-4 col-lg-3">
-            <nav class="navbar nav nav-pills nav-stacked">
-                <div class="menu-items">
-                </div>
-            </nav>
-        </div>
-        <section class="page-header col-xs-8 col-xs-offset-4 col-lg-9 col-lg-offset-3">
-            <section class="col-xs-5 col-xs-offset-5 col-lg-9 col-lg-offset-1">
-                <img class="image-header-postnl-logo" alt="PostNL logo" src="media/PostNL-logo.png">
-            </section>
-            <br/>
-        </section>
-        <section class="main-content col-xs-8 col-xs-offset-4 col-lg-7 col-lg-offset-4">
-            <h1 class="project-name">Manual PostNL app for <b>Shopify</b></h1>
-            <div style="margin-top:10px">
+ <div class="row">
+ <div class="menu col-xs-4 col-lg-3">
+ <nav class="navbar nav nav-pills nav-stacked">
+ <div class="menu-items">
+ </div>
+ </nav>
+ </div>
+ <section class="page-header col-xs-8 col-xs-offset-4 col-lg-9 col-lg-offset-3">
+ <section class="col-xs-5 col-xs-offset-5 col-lg-9 col-lg-offset-1">
+ <img class="image-header-postnl-logo" alt="PostNL logo" src="media/PostNL-logo.png">
+ </section>
+ <ul class="languagepicker">
+ <li id="NL">Nederlands</li>
+ <li id="EN">English</li>
+ </ul>
+ <br/>
+ </section>
+ <section class="main-content col-xs-8 col-xs-offset-4 col-lg-7 col-lg-offset-4">
+ <h1 class="project-name">PostNL App Manual for <b>Shopify</b></h1>
+ <div style="margin-top:10px">
 
 <h1 id="1">1. Introduction</h1>
-<p>
-    With the PostNL Shopify plug‑in you can easily ship your orders with PostNL.
-    You can print shipping labels, register your shipment with PostNL and track
-    the status of your parcels.
-</p>
+ <p>
+ With the PostNL app for Shopify, you can easily ship your orders with PostNL.
+ You can print shipping labels, register shipments with PostNL and track the status of your parcels.
+ </p>
 
-<p>
-    With this PostNL plug‑in, Dutch and Belgian merchants can create different
-    types of shipments:
-</p>
+ <p>
+ The PostNL app allows Dutch and Belgian online retailers to create different types of shipments:
+ </p>
+ <ul>
+ <li><b>Parcels within the Netherlands:</b> home delivery or collection from a PostNL location</li>
+ <li><b>Parcels within Belgium:</b> home delivery or collection from a PostNL location</li>
+ <li><b>Parcels within the EU</b></li>
+ <li><b>Parcels outside the EU</b></li>
+ <li><b>Mailbox parcels:</b> shipments to the Netherlands, Belgium, EU and non-EU destinations</li>
+ </ul>
 
-<ul>
-    <li><b>Parcels Netherlands:</b> home delivery or pick‑up at a PostNL point</li>
-    <li><b>Parcels Belgium:</b> home delivery or pick‑up at a PostNL point</li>
-    <li><b>Parcels within the EU</b></li>
-    <li><b>Parcels outside the EU</b></li>
-    <li><b>Letterbox parcels:</b> to the Netherlands, Belgium, EU and non‑EU destinations</li>
-</ul>
-<h1 id="2">2. Installing the PostNL app</h1>
+ <h1 id="2">2. Installing the PostNL app</h1>
+ <h2 id="2_1">2.1. New installation</h2>
 
-<h2 id="2_1">2.1. New installation</h2>
+ <p>Follow these steps to install the PostNL app:</p>
+ <ol>
+ <li>In your Shopify environment, go to <span class="nice">Apps</span>.</li>
+ <li>Click <span class="nice">Visit Shopify App Store</span> in the top-right corner.</li>
+ <li>If you have multiple Shopify stores, select the store where you want to install the app.</li>
+ <li>Enter <span class="nice">PostNL</span> in the search bar and press Enter.</li>
+ <li>Select the <span class="nice">PostNL</span> app and click <span class="nice">Install</span>.</li>
+ </ol>
 
-<p>To install the PostNL plug‑in, follow these steps:</p>
-<ol>
-    <li>In your Shopify environment, go to Apps</li>
-    <li>Click the button <span class="nice">Go to the Shopify App Store</span> in the top right corner</li>
-    <li>Select the desired shop if you manage multiple Shopify stores</li>
-    <li>Type <span class="nice">PostNL</span> in the search bar and press enter</li>
-    <li>Click the <span class="nice">PostNL</span> app and then click <span class="nice">Install</span></li>
-</ol>
+ <h2 id="2_2">2.2. Updating an existing installation</h2>
+ <p>
+ The app is automatically updated whenever a new version becomes available. No manual maintenance is required.
+ </p>
 
-<h2 id="2_2">2.2. Updating an existing installation</h2>
-<p>
-    The app will automatically update as soon as a new version becomes available.
-    No manual maintenance is needed.
-</p>
+ <h2 id="2_3">2.3. Testing</h2>
+ <p>
+ After installing and configuring the app, we recommend placing a test order to check that the ordering process works as expected.
+ Also check whether the checkout meets your requirements.
+ </p>
 
-<h2 id="2_3">2.3. Testing</h2>
-<p>
-    We recommend going through the checkout process by placing a test order after installing and configuring the app to ensure the checkout experience meets your expectations.
-</p>
+ <p>
+ Once the app has been configured, you can test registering shipments with PostNL and printing shipping labels.
+ You will not be charged as long as you do not hand over the parcels to PostNL.
+ </p>
 
-<p>
-    After configuring the app, you can test registering shipments with PostNL and printing shipping labels.
-    No fees will be incurred as long as the labels are not handed over to PostNL.
-</p>
+ <h1 id="3">3. Configuration</h1>
+ <p>
+ Go to <span class="nice">Apps > Installed Apps > PostNL</span> to open the PostNL app.
+ Click <span class="nice" translate="no">Settings</span> in the top-right corner to configure the app.
+ </p>
 
-<h1 id="3">3 Configuration</h1>
-<p>
-    Go to <span class="nice">Apps > Installed Apps > PostNL</span> to open the PostNL app.
-    Click <span class="nice" translate="no">Settings</span> in the top right corner to configure the app.
-</p>
+ <h2 id="3_1">3.1. Account</h2>
+ <h3 id="3_1_1">3.1.1. API key</h3>
+ <p>
+ The API key is essential for connecting your store to PostNL.
+ In your <a href="https://mijn.postnl.nl/c/BP2_Mod_Login.app?inresponseto=&RelayState=&startURL=%2F">PostNL Business</a> account,
+ you can find your API keys alongside your customer details under
+ <span class="nice">Account → Company details → Manage API</span>.
+ </p>
 
-<h2 id="3_1">3.1. Account</h2>
+ <p>
+ <b>Important:</b> Separate API keys are available for the Sandbox and Production environments.
+ Make sure you enter your <u>production</u> API key here, not your sandbox API key.
+ </p>
 
-<h3 id="3_1_1">3.1.1. API key</h3>
-<p>
-    The first important part of the integration is the API key. In your
-    <a href="https://mijn.postnl.nl/c/BP2_Mod_Login.app?inresponseto=&RelayState=&startURL=%2F">PostNL Business</a>
-    environment you can find your customer data and API keys under
-    <span class="nice">Account → Company details → Manage API</span>.
-</p>
+ <img class='center-large-image' alt="" src="media/A_Apikey.JPG">
 
-<p>
-    <b>Note:</b> There are separate API keys for Sandbox and Production.
-    Make sure to enter the <u>production</u> API key here and not the sandbox key.
-</p>
+ <h3 id="3_1_2">3.1.2. Customer details</h3>
+ <p>
+ You can find your customer details in your
+ <a href="https://mijn.postnl.nl/c/BP2_Mod_Login.app?inresponseto=&RelayState=&startURL=%2F">PostNL Business</a> account.
+ Carefully enter your customer number, customer code, location code, non-EU customer code type
+ (the two letters of your non-EU customer code) and the four digits of your customer code for non-EU shipments
+ in the <span class="nice">Customer details</span> section.
+ </p>
 
-<img class='center-large-image' alt="" src="media/A_ApikeyENG.jpg">
+ <p>
+ If you cannot find these details in your PostNL Business account,
+ please contact your PostNL account manager.
+ </p>
 
-<h3 id="3_1_2">3.1.2. Customer information</h3>
-<p>
-    In your
-    <a href="https://mijn.postnl.nl/c/BP2_Mod_Login.app?inresponseto=&RelayState=&startURL=%2F">PostNL Business</a>
-    environment you can find your customer information.
-    Enter the customer number, customer code, location code, non-EU customer code type (the two letters),
-    and the four-digit customer code for non-EU shipments in the <span class="nice">Customer information</span> section.
-</p>
+ <img class='center-large-image' alt="" src="media/A_klantgegevens.JPG">
 
-<p>
-    If you cannot find this customer information in your PostNL Business account,
-    please contact your PostNL account representative.
-</p>
+ <h3 id="3_1_3">3.1.3. Sender address</h3>
+ <p>
+ Enter your company's address in the <span class="nice">Sender address</span> section.
+ </p>
 
-<img class='center-large-image' alt="" src="media/A_klantgegevensENG.jpg">
+ <img class='center-large-image' alt="" src="media/A_Afzendadres.JPG">
 
-<h3 id="3_1_3">3.1.3. Sender address</h3>
-<p>
-    Enter the address of your company under <span class="nice">Sender address</span>.
-</p>
+ <h3 id="3_1_4">3.1.4. Return address</h3>
+ <p>
+ For shipments originating from the Netherlands, return labels can be created using a business reply number.
+ For shipments originating from Belgium, returns are created using the sender address.
+ </p>
+ <p>
+ The return address fields are displayed based on the country selected for the sender address.
+ Enter your company's return details here.
+ You can find your <span class="nice">return customer code</span> in your
+ <a href="https://mijn.postnl.nl/c/BP2_Mod_Login.app?inresponseto=&RelayState=&startURL=%2F">PostNL Business</a>
+ account or request it from your PostNL account manager.
+ </p>
+ <p>
+ Click <span class="nice">Save</span> to save your settings.
+ </p>
 
-<img class='center-large-image' alt="" src="media/A_AfzendadresENG.jpg">
+ <img class='center-large-image' alt="" src="media/A_retouradres.JPG">
 
-<h3 id="3_1_4">3.1.4. Return address</h3>
-<p>
-    When shipping from the Netherlands, a return label can be created using a reply number.
-    When shipping from Belgium, the return shipment is created based on the sender address.
-</p>
+ <h2 id="3_2">3.2. General settings</h2>
 
-<p>
-    Depending on the country selected in the sender address, the return fields will be displayed.
-    Enter your company’s return details here.
-    Your <span class="nice">return customer code</span> is available in your
-    <a href="https://mijn.postnl.nl/c/BP2_Mod_Login.app?inresponseto=&RelayState=&startURL=%2F">PostNL Business</a>
-    environment or via your PostNL contact person.
-</p>
+ <img class='center-large-image' alt="" src="media/A_Algemene instellingen.JPG">
 
-<p>
-    Press <span class="nice">Save</span> during the process to store your configuration.
-</p>
+ <h3 id="3_2_1">3.2.1. Default page format</h3>
+ <p>
+ Select whether you want to print shipping labels using a <b>standard printer (A4)</b>
+ or a <b>label printer (A6)</b>.
+ If you select A4, you can specify the starting position on the A4 sheet when printing labels.
+ </p>
 
-<img class='center-large-image' alt="" src="media/A_retouradresENG.jpg">
+ <h3 id="3_2_2">3.2.2. Description on label</h3>
+ <p>
+ This option allows you to add a description to the shipping label in addition to the order number or order name.
+ The description is displayed at the top centre of the shipping label.
+ </p>
 
-<h2 id="3_2">3.2. General settings</h2>
+ <h3 id="3_2_3">3.2.3. Fulfilment</h3>
+ <p>
+ You can choose to mark your orders as <span class="nice">Fulfilled</span> manually.
+ This means you need to update the status of your orders yourself.
+ Would you prefer this to happen <span class="nice">automatically</span>?
+ Select the Automatic option.
+ The order status will change to <span class="nice">Fulfilled</span> once the parcel receives its first scan at PostNL.
+ </p>
 
-<img class='center-large-image' alt="" src="media/A_Algemene instellingenENG.jpg">
-
-<h3 id="3_2_1">3.2.1. Default page selection</h3>
-<p>
-    Here you specify whether you want to print the label using a 
-    <b>standard printer (A4)</b> or a <b>label printer (A6)</b>.
-    If you choose A4 here, you can specify the starting position on the A4 sheet when printing labels.
-</p>
-
-<h3 id="3_2_2">3.2.2. Description on label</h3>
-<p>
-    With this option, you can add a description to the label in addition to the order number or order name.
-    This description will be placed at the top, centered on the shipping label.
-</p>
-
-<h3 id="3_2_3">3.2.3. Fulfilment</h3>
-<p>
-    You have the option to manually set the status of your orders to 
-    <span class="nice">Fulfilled</span>.
-    This means that a manual action is required to update the order status.
-    Prefer this to happen <span class="nice">automatically</span>?
-    Then select the option Automatic. Once the parcel receives its first scan at PostNL,
-    the status changes to <span class="nice">Fulfilled</span>.
-</p>
-
-<h3 id="3_2_4">3.2.4. Fulfilment notification</h3>
-<p>
-    When the order is fulfilled, the recipient will receive an email 
-    with the shipment status.
-</p>
+ <h3 id="3_2_4">3.2.4. Fulfilment notification</h3>
+ <p>
+ Once an order has been fulfilled, the recipient receives an email containing the shipment status.
+ </p>
 
 <h2 id="3_3">3.3. Default export settings</h2>
-<p>
-    With the default export settings you link the 
-    <span class="nice">PostNL shipping method</span> 
-    to the shipping zones you have created in Shopify.
-    It is very important that the shipping zones match PostNL’s different shipping methods
-    and that <b>no shipping rates exist with the same name</b>.
-    This does not apply to 'PostNL afhaalpunten' for the Netherlands and Belgium,
-    as the PostNL app creates these rates automatically.
-    If duplicate names do exist, 
-    they must be completely deleted first and then recreated with a unique name.
-    <br><br>
-    For more information about international shipping products, visit
-    <a href="https://www.postnl.nl/zakelijk/pakket-versturen/pakket-buitenland/">
-        the information page
-    </a>
-    or contact your PostNL account manager.
-</p>
+ <p>
+ The default export settings allow you to link <span class="nice">PostNL shipping methods</span>
+ to the shipping zones you have created in Shopify.
+ It is important that your shipping zones match the different PostNL shipping methods
+ and that <b>no shipping rates have the same name</b>.
+ This does not apply to 'PostNL pickup point' rates for the Netherlands and Belgium,
+ as these are automatically created by the PostNL app.
+ If shipping rates with duplicate names already exist, they must be completely removed
+ and then recreated with unique names.
 
-<img class='center-large-image' alt="" src="media/Overzicht ExportinstellingenENG.png">
+ <br><br>
+
+ For more information about international shipping products, visit
+ <a href="https://www.postnl.nl/zakelijk/pakket-versturen/pakket-buitenland/">the information page</a>
+ or contact your PostNL account manager.
+ </p>
+
+ </p>
+<img class='center-large-image' alt="" src="media/Overzicht Exportinstellingen.png">
 
 <h3 id="3_3_1">3.3.1. Shipping method settings</h3>
 <p>
-    When you click <span class="nice">Manage</span> for a shipping zone,
-    a new window opens. Here you can choose whether you want to use
-    the <span class="nice">PostNL shipping methods</span>.
-    If you enable PostNL shipping methods, select which options you want to offer for each type of shipment.
+Clicking <span class="nice">Manage</span> next to a shipping zone opens a new window.
+Here you can specify whether you want to use PostNL shipping methods.
+If you choose to use <span class="nice">PostNL shipping methods</span>,
+select the shipping methods you want to use for each type of shipment.
 </p>
 
-<img class='center-large-image' alt="" src="media/Overzicht verzendmethodes PostNLENG.jpg">
+<img class='center-large-image' alt="" src="media/Overzicht verzendmethodes PostNL.jpg">
 
 <ul>
-    <li>
-        <b>Standard delivery Netherlands (from the Netherlands):</b>
-Parcels are delivered to a home or business address in the Netherlands. The merchant is also located in the Netherlands.
-    </li>
-
-    <li>
-        <b>Pick-up at a PostNL point Netherlands (from the Netherlands):</b>
-Parcels are delivered to a PostNL pick-up point in the Netherlands. The merchant is also located in the Netherlands.
-    </li>
-
-    <li>
-        <b>Standard delivery Belgium (from the Netherlands):</b>
-Parcels are delivered to a home or business address in Belgium. The merchant is located in the Netherlands.
-    </li>
-
-    <li>
-        <b>Pick-up at a PostNL point Belgium (from the Netherlands):</b>
-Parcels are delivered to a PostNL pick-up point in Belgium. The merchant is located in the Netherlands.
-    </li>
-
-    <li>
-        <b>Standard delivery Belgium (from Belgium):</b>
-Parcels are delivered to a home or business address in Belgium. The merchant is also located in Belgium.
-    </li>
-
-    <li>
-        <b>Pick‑up at a PostNL point Belgium (from Belgium):</b>
-        Parcels are delivered to a PostNL pick‑up point in Belgium. The merchant is also located in Belgium.
-    </li>
-
-    <li>
-        <b>Delivery within the EU:</b> For all shipments to EU destinations.
-    </li>
-
-    <li>
-        <b>Delivery outside the EU:</b> for all shipments to non-EU destinations.
-    </li>
-
-    <li>
-        <b>(Letterbox) packets International / EU:</b>
-        For letterbox parcels and small parcels sent within or outside Europe.
-    </li>
+<li><b>Standard delivery Netherlands (from the Netherlands):</b> shipping methods for home or office delivery within the Netherlands. The online store is also based in the Netherlands.</li>
+<li><b>Pickup at a PostNL location Netherlands (from the Netherlands):</b> shipping methods for delivery to a PostNL pickup location in the Netherlands. The online store is also based in the Netherlands.</li>
+<li><b>Standard delivery Belgium (from the Netherlands):</b> shipping methods for home or office delivery in Belgium. The online store is based in the Netherlands.</li>
+<li><b>Pickup at a PostNL location Belgium (from the Netherlands):</b> shipping methods for delivery to a PostNL pickup location in Belgium. The online store is based in the Netherlands.</li>
+<li><b>Standard delivery Belgium (from Belgium):</b> shipping methods for home or office delivery within Belgium. The online store is also based in Belgium.</li>
+<li><b>Pickup at a PostNL location Belgium (from Belgium):</b> shipping methods for delivery to a PostNL pickup location in Belgium. The online store is also based in Belgium.</li>
+<li><b>Delivery within the EU:</b> the shipping method for European shipments.</li>
+<li><b>Delivery outside the EU:</b> the shipping method for worldwide shipments.</li>
+<li><b>International / EU mailbox parcels and small parcels:</b> shipping methods for mailbox parcels and small parcels sent within and outside Europe.</li>
 </ul>
 
 <p>
-    Is your webshop located in <b>the Netherlands</b>?
-    Always choose a shipping method from the categories marked with
-    <b>(from the Netherlands)</b>.
-    This does not apply to European and worldwide shipping methods.
+Is your online store based in the <b>Netherlands</b>?
+Always select a shipping method from a category marked <b>(from the Netherlands)</b>.
+This does not apply to European and worldwide shipping methods.
 </p>
 
 <p>
-    Is your webshop located in <b>Belgium</b>?
-    Always choose a shipping method from the categories marked with
-    <b>(from Belgium)</b>.
-    This does not apply to European and worldwide shipping methods.
-</p>
-<h3 id="3_3_2">3.3.2 Pick‑up points</h3>
-<p>
-<b>Merchants with a Shopify Grow (formerly Shopify), Advanced or Plus plan can display PostNL pick‑up points on the Shipping page during checkout. For merchants with a Shopify Basic plan, the pick‑up points can be shown on the Thank‑you page.</b>
+Is your online store based in <b>Belgium</b>?
+Always select a shipping method from a category marked <b>(from Belgium)</b>.
+This does not apply to European and worldwide shipping methods.
 </p>
 
-<h4 id="3_3_2_1"><b>Activate pick‑up points (Grow, Advanced and Plus)</b></h4>
+<h3 id="3_3_2">3.3.2. Pickup points</h3>
 <p>
-When installing the PostNL app, a shipping rate is automatically created per <b>shipping zone</b> 
-(go to <span class="nice">Settings > Shipping & Delivery > General shipping rates</span>).  
-This rate, called <b>PostNL pick‑up points (rates provided by the app)</b>, allows consumers to have their parcel delivered to a PostNL pick‑up location.
+<b>Merchants using Shopify Grow (formerly Shopify), Advanced or Plus can display PostNL pickup points
+on the Shipping page during checkout.
+Merchants using Shopify Basic can display pickup points on the Thank you page.</b>
 </p>
 
-<img class='center-small-image' alt="" src="media/PostNL AfhaalpunttariefENG.png">
+<h4 id="3_3_2_1"><b>Enabling pickup points (Grow, Advanced and Plus)</b></h4>
+<p>
+When you install the PostNL app, a shipping rate is automatically created for each <b>shipping zone</b>
+(go to <span class="nice">Settings > Shipping and delivery > General shipping rates</span>).
+This shipping rate, called <b>PostNL pickup points (rates provided by app)</b>,
+allows customers to have their parcels delivered to a PostNL pickup location.
+</p>
+
+<img class='center-small-image' alt="" src="media/PostNL Afhaalpunttarief.png">
 
 <p>
-If you install the PostNL app first and only then create your Shipping Zones, the rate will not appear automatically, and you will need to manually add the PostNL pick‑up point rate.
+If you install the PostNL app before creating your shipping zones,
+this shipping rate will not automatically appear in your Shopify settings.
+In that case, you need to create the PostNL pickup point rate manually.
 <ol>
-    <li>Click <span class="nice">+ Add rate</span> under the shipping zone</li>
-    <li>Select <b>Use carrier or app to calculate rates</b></li>
-    <li>Select <b>PostNL pick‑up points (rates provided by the app)</b></li>
-    <li>Select <u>all</u> <b>Services</b>. This ensures pick‑up points are displayed in checkout when a valid delivery address is entered.</li>
+<li>Click <span class="nice">+ Add rate</span> under the shipping zone.</li>
+<li>Under Rate type, select <b>Use carrier or app to calculate rates</b>.</li>
+<li>Select <b>PostNL pickup points (rates provided by app)</b>.</li>
+<li>Select <u>all</u> <b>Services</b>. This ensures that pickup points are displayed during checkout when they are near the delivery address.</li>
 </ol>
 </p>
 
 <p>
-Then, in the PostNL app, go to <span class="nice">Settings > Default export settings</span> 
-and click <span class="nice">Manage</span> next to Netherlands – PostNL pick‑up point.  
-Here you can determine whether PostNL pick‑up points are shown during checkout and set the <b>price</b> for this shipping method.  
-In this menu, you can also specify which shipping method applies to pick‑up locations.
+Next, open the PostNL app and go to <span class="nice">Settings > Default export settings</span>.
+Click <span class="nice">Manage</span> next to Netherlands – PostNL pickup point.
+Here you can choose whether PostNL pickup points are displayed during checkout
+and set the <b>price</b> for this shipping method.
+You can also select which shipping method applies to pickup locations.
 </p>
 
-<img class='center-large-image' alt="" src="media/PostNL Afhaalpunttarief ZoneENG.png">
-<img class='center-small-image' alt="" src="media/Afhaalpunten selectie verzendmethodeENG.jpg">
+<img class='center-large-image' alt="" src="media/PostNL Afhaalpunttarief Zone.png">
+<img class='center-small-image' alt="" src="media/Afhaalpunten selectie verzendmethode.jpg">
 
 <p>
-The following shipping methods are available for PostNL pick‑up points:
+The following shipping methods are available for PostNL pickup points:
 <ul>
-<li><b>Pick‑up at a PostNL point Netherlands (from the Netherlands):</b> for pick‑up points in the Netherlands; merchant address is in the Netherlands.</li>
-<li><b>Pick‑up at a PostNL point Netherlands (from Belgium):</b> for pick‑up points in the Netherlands; merchant address is in Belgium.</li>
-<li><b>Pick‑up at a PostNL point Belgium (from the Netherlands):</b> for pick‑up points in Belgium; merchant address is in the Netherlands.</li>
-<li><b>Pick‑up at a PostNL point Belgium (from Belgium):</b> for pick‑up points in Belgium; merchant address is in Belgium.</li>
+<li><b>Pickup at a PostNL location Netherlands (from the Netherlands):</b> shipping methods for pickup locations in the Netherlands. The online store is also based in the Netherlands.</li>
+<li><b>Pickup at a PostNL location Netherlands (from Belgium):</b> shipping methods for pickup locations in the Netherlands. The online store is based in Belgium.</li>
+<li><b>Pickup at a PostNL location Belgium (from the Netherlands):</b> shipping methods for pickup locations in Belgium. The online store is based in the Netherlands.</li>
+<li><b>Pickup at a PostNL location Belgium (from Belgium):</b> shipping methods for pickup locations in Belgium. The online store is also based in Belgium.</li>
 </ul>
 </p>
 
-<p>Save the settings and the pick‑up points will appear in your checkout.</p>
+<p>Save your settings. Pickup points will now be displayed during checkout.</p>
 
-<img class='center-small-image' alt="" src="media/CheckoutAfhaallocatiesENG.png">
+<img class='center-small-image' alt="" src="media/CheckoutAfhaallocaties.png">
 
-<h4 id="3_3_2_2"><b>Dynamic rates for Pick‑up Points (Grow, Advanced or Plus)</b></h4>
+<h4 id="3_3_2_2"><b>Dynamic rates for pickup points (Grow, Advanced or Plus)</b></h4>
 <p>
-Want to set different rates for Pick‑up Points? You can! After selecting a shipping method, scroll down. First specify the minimum order amount required for customers to pick up their order at a PostNL point. Then choose whether you want to use <span class="nice">(1) a fixed rate</span> or <span class="nice">(2) conditional rates</span>.
-The shipping costs can vary based on the <b>total order amount</b> or the <b>weight of the shipment</b>. Add as many rates as you need. When dynamic rates are enabled, the fixed rate will be disabled.
+Want to set different rates for pickup points? You can!
+After selecting a shipping method, scroll down.
+First, specify the minimum order value required for customers to collect their order from a PostNL pickup location.
+Then choose between <span class="nice">(1) a fixed rate</span>
+or <span class="nice">(2) rates based on conditions</span>.
+Shipping costs can vary depending on the total <b>order value</b> or <b>weight</b> of the order.
+You can add as many rates as needed.
+When dynamic rates are configured, the fixed rate no longer applies.
 </p>
 
-<img class='center-small-image' alt="" src="media/Dynamische tarieven afhaalpuntenENG.jpg">
-		    
-<h4 id="3_3_2_2"><b>Activating Pick‑up Points (Basic)</b></h4>
+<img class='center-small-image' alt="" src="media/Dynamische tarieven afhaalpunten.jpg">
+
+<h4 id="3_3_2_2"><b>Enabling pickup points (Basic)</b></h4>
 <p>
-Using a Shopify Basic plan? Learn how to display PostNL pick‑up points on your checkout’s Thank You page. </p>
+Do you have a Shopify Basic plan?
+Follow the instructions below to display PostNL pickup points on the Thank you page of your checkout.
+</p>
 
 <p>
-<b>If you installed the PostNL app before 1 February 2025, make sure to apply the update for the Thank You page and the Order Status page starting 2 September 2025.
-You can do this by following the steps below.</b></p>
-				
+<b>If you installed the PostNL app before 1 February 2025,
+make sure you update your Thank you page and Order status page as required from 2 September 2025.
+Follow the steps below to complete this update.</b>
+</p>
+
 <p>
 <ol>
 <li>Go to <span class="nice">Settings</span> in Shopify.</li>
-<li>Click <span class="nice">Checkout</span>.</li> 
-<li>The required update will appear at the top.</li>
+<li>Click <span class="nice">Checkout</span>.</li>
+<li>The required update will be displayed at the top of the page.</li>
 <img class='center-large-image' alt="" src="media/AAAAA_Checkout update.jpg">
-<li>Perform the requested action.</li>
-<li>Then, under Checkout Settings, click <b>Customize</b> in the <span class="nice">Configuration block</span>.</li>
-<li>At the top center of the page, click <b>Checkout</b>.</li>
-<img class='center-large-image' alt="" src="media/AAAAA_Checkout paginas updateENG.jpg">
-<li>Select the <b>Thank You page</b> and publish it.</li>
-<li>Repeat step (7) for the <b>Order Status page</b>. </li>    
+<li>Complete the requested action.</li>
+<li>In the Checkout settings, click <b>Customize</b> in the <span class="nice">Configuration</span> section.</li>
+<li>At the top centre of the page, click <b>Checkout</b>.</li>
+<img class='center-large-image' alt="" src="media/AAAAA_Checkout paginas update.jpg">
+<li>Select the <b>Thank you page</b> and publish it.</li>
+<li>Repeat step 7 for the <b>Order status page</b>.</li>
 </ol>
 </p>
 
 <p>
-Now configure the Pick‑up Points:</p>
-				
+Now configure the pickup points:
+</p>
+
 <ol>
-<li>Create a shipping rate for PostNL pick‑up points via <span class="nice">Settings > Shipping & Delivery > General shipping rates</span>. </li>
-<li>Next, in the PostNL app, go to <span class="nice">Settings > Default export settings</span> and click Manage next to the shipping rate you just created.</li> 
-<li>Choose the desired PostNL shipping product under <b>Pick‑up at a PostNL point Netherlands</b> (or Belgium). </li>
-<li>Save the selected shipping product.</li>  
-<li>Save the PostNL settings.</li> 
+<li>Create a shipping rate for PostNL pickup points under
+<span class="nice">Settings > Shipping and delivery > General shipping rates</span>.
+<img class='center-image' alt="" src="media/PostNL afhaalpunt basic.jpg"></li>
+<li>Next, open the PostNL app and go to
+<span class="nice">Settings > Default export settings</span>.
+Click <span class="nice">Manage</span> next to the shipping rate you just created.</li>
+<li>Under <b>Pickup at a PostNL location Netherlands</b> (or Belgium),
+select the desired PostNL shipping product.
+<img class='center-image' alt="" src="media/PostNL afhaalpunt basic verzendproduct.jpg"></li>
+<li>Save the selected shipping product.</li>
+<li>Save the PostNL settings.</li>
 </ol>
 </p>
 
-<p>If the customer forgets to select a pick‑up point on the Thank You page, they will receive a <b>reminder email</b> after 30 minutes.
-This allows them to select a pick‑up point afterwards. </p>
-
-<img class='center-image' alt="" src="media/PostNL afhaalpunt basic.jpg">
-<img class='center-image' alt="" src="media/PostNL afhaalpunt basic verzendproductENG.jpg">
-
+<p>
+If a customer forgets to select a pickup point on the Thank you page,
+they will receive a <b>reminder email</b> after 30 minutes.
+They can then select a pickup point.
+</p>
 
 <span class="nice"><h3 id="3_3_3"><b>Example: configuring shipping methods</b></h3>
-                    <p>
-                    <i>
-My webshop is located in the Netherlands. For the Netherlands, I have created one shipping zone with two different prices: one price for standard delivery and one price for Pick‑up Points.
-                    </p>
-<img class='center-image' alt="" src="media/PostNL Afhaalpunttarief.png">
-                    <p>  
-Next, I go to the [Settings of the PostNL app > Default export settings]. There I select, for PostNL Standard and PostNL Pick‑up Points, a shipping method that matches the Dutch shipping options.
-                    </p>
-For PostNL Standard, I choose one of the shipping methods from the category <b>Standard delivery Netherlands (from the Netherlands).</b>    
-                    </p>
-                    <p>
-For PostNL Pick‑up Points, I choose one of the shipping methods from the category <b>PostNL Pick‑up Points</b>. Note: here I also enter the <b>price</b> for Pick‑up Points (and not in Shopify’s Shipping & Delivery settings as is the case for PostNL Standard).
-</i> </p>
-</span>
-                
-<h3 id="3_3_4">3.3.3 Shipping options</h3>
 <p>
-Some shipping methods include the following additional shipping options. Below you will find an explanation of what each option includes.
+<i>
+My online store is based in the Netherlands.
+I have created one shipping zone for the Netherlands with two different rates:
+one for standard delivery and one for pickup points.
+</p>
+
+<img class='center-image' alt="" src="media/PostNL Afhaalpunttarief.png">
+
+<p>
+Next, I go to [PostNL app Settings > Default export settings].
+There, I select suitable shipping methods for PostNL Standard and PostNL pickup points.
+</p>
+
+For PostNL Standard, I select one of the shipping methods from the
+<b>Standard delivery Netherlands (from the Netherlands)</b> category.
+</p>
+
+<p>
+For PostNL pickup points, I select one of the shipping methods from the
+<b>PostNL Pickup Points</b> category.
+Note that I also enter the <b>price</b> for pickup points here,
+rather than in Shopify's Shipping and delivery settings,
+as I would for PostNL Standard.
+</i>
+</p>
+</span>
+
+<h3 id="3_3_4">3.3.3. Shipping options</h3>
+<p>
+Some shipping methods offer additional shipping options.
+The available options are explained below.
 </p>
 <ul>
-<li><b>Signature on delivery: </b> choose this option if you want confirmation that the order is delivered to the correct person.</li>
-<li><b>Home address only: </b> with this option, the order will not be delivered to neighbors.</li>
-<li><b>Return if not home: </b> with this option, the order will be returned immediately if it cannot be delivered to the recipient.</li>
-<li><b>Increased liability: </b> shipping valuable goods? With our increased liability option, the contents of your parcel are insured against damage or loss. Indicate the insured amount when using this option.</li>
-<li><b>Notification</b> (in combination with pick‑up at a PostNL point): with this option, the recipient will receive a notification when the parcel arrives at the PostNL point.</li>      
+<li><b>Signature on delivery:</b> select this option if you want confirmation that the shipment has been received by the intended recipient.</li>
+<li><b>Home address only:</b> this option prevents the parcel from being delivered to neighbours.</li>
+<li><b>Return if delivery is unsuccessful:</b> the parcel will be returned immediately if it cannot be delivered to the recipient.</li>
+<li><b>Increased liability:</b> shipping valuable goods? With increased liability, the contents of your parcel are insured against damage or loss. Specify the amount you want to insure the shipment for.</li>
+<li><b>Notification</b> (in combination with pickup at a PostNL location): the recipient receives a notification when the parcel arrives at the PostNL pickup location.</li>
 </ul>
 
+<h3 id="3_3_5">3.3.4. Mailbox parcel</h3>
 <p>
-Do all your products fit through the letterbox (38 x 26.5 x 3.2 cm) and do they weigh no more than 2 kg?  
-Then it is advisable to ship the orders as a <span class="nice">letterbox parcel</span>.  
-This option is available for shipments within the Netherlands and both within and outside the EU.
+Do all your products fit through a letterbox (38 x 26.5 x 3.2 cm) and weigh no more than 2 kg?
+If so, we recommend shipping your orders as <span class="nice">mailbox parcels</span>.
+This option is available for shipments within the Netherlands and to destinations within and outside the EU.
 </p>
-
 <p>
-It is also possible to send an individual order as a letterbox parcel.
+You can also choose to ship an individual order as a mailbox parcel.
 </p>
 
 <p>
 <b>See section 4.3.1 for more information.</b>
 </p>
 
-
 <h2 id="3_4">3.4. Alternative shipping option</h2>
 <p>
-With this setting, you can apply a different shipping method for orders above a certain amount  
-than the one configured under the default export settings.
+This setting allows orders above a specified value to use a different shipping method
+from the one configured in the default export settings.
 </p>
+<p>
+Select <span class="nice">Yes</span> if you want to use an alternative shipping method.
+Then specify the minimum order value at which the alternative shipping method should apply
+and select the desired shipping option.
+</p>
+
+<img class='center-large-image' alt="" src="media/A_AlternatieveVerzendwijze.JPG">
 
 <p>
-Select <span class="nice">Yes</span> if you want to use the alternative shipping method.  
-Then indicate from which order value the alternative shipping method should apply  
-and select the desired option.
+<b>Important:</b> if a customer places an order that exceeds the configured threshold
+but chooses delivery to a PostNL pickup location,
+the alternative shipping method will not be applied.
 </p>
-
-<img class='center-large-image' alt="" src="media/A_AlternatieveVerzendwijzeENG.jpg">
-
-<p>
-<b>Note:</b> If your customer places an order above the amount configured for the alternative shipping method,  
-but chooses pick‑up at a PostNL point during checkout, then the alternative shipping method will NOT be applied.
-</p>
-
 
 <h2 id="3_6">3.6. Worldwide shipping</h2>
 <p>
-To create a customs form for worldwide shipments, the weight per parcel,  
-country of origin and HS code are required.
+To generate customs documents for worldwide shipments,
+the parcel weight, country of origin and HS code are required.
 </p>
-
 <p>
-These product attributes can be added in Shopify.  
-Go to <span class="nice">Products</span> → open a product → scroll down to the  
-<span class="nice">Shipping</span> section and enter the <b>weight, country of origin, and HS code</b>.
+You can add these details to your products in Shopify.
+Go to <span class="nice">Products</span> → Open a product → Scroll down to the
+<span class="nice">Shipping</span> section and enter the
+<b>weight, country of origin and HS code</b>.
 </p>
-
 <p>
-<b>Note:</b> It is important that each product has an HS code configured.  
-If not, there is a risk that the parcel will not pass through customs.
+<b>Important:</b> make sure an HS code has been entered for every product.
+Without an HS code, your shipment may be delayed or rejected by customs.
 </p>
 
-<img class='center-image' alt="" src="media/A_KenmerkennonEUENG.jpg">
-<h1 id="4">4. Using the plug‑in</h1>
+<img class='center-image' alt="" src="media/A_KenmerkennonEU.JPG">
 
+<h1 id="4">4. Using the app</h1>
 <h2 id="4_1">4.1. Creating a shipping label</h2>
 <p>
-Shipping labels can be created in the <b>Shopify order overview</b> or in the 
-<b>PostNL app order overview</b>.
+You can create shipping labels from the <b>Shopify order overview</b>
+or the <b>PostNL app order overview</b>.
 </p>
 
 <h3 id="4_1_1">4.1.1. Shopify order overview</h3>
 <p>
-When you open an order in the Shopify orders overview, you’ll find the 
-<span class="nice">more actions</span> button at the top of the page.
-From this menu, select the PostNL option <span class="nice"><b>Print label & pre‑announce</b></span>.  
-The shipment will then be pre‑announced and the shipping label will be downloaded.
+After opening an order in the Shopify order overview,
+you will find the <span class="nice">More actions</span> button at the top of the page.
+In this menu, select the PostNL option
+<span class="nice"><b>Print label & register shipment</b></span>.
+The shipment will be registered with PostNL and the shipping label will be downloaded.
 </p>
 
 <p>
-You can also print labels and pre‑announce multiple orders at once. In the orders overview, select the orders you want to process. Then click the <span class="nice">···</span> (three dots) on the right and choose 
-<span class="nice"><b>Print label & pre‑announce</b></span>.
- All selected shipments will be pre‑announced, and multiple labels will download at the same time.”
+You can also print labels and register multiple orders with PostNL at the same time.
+Return to the order overview and select the orders by ticking their checkboxes.
+Then click the <span class="nice">···</span> (three dots) on the right
+and select <span class="nice"><b>Print label & register shipment</b></span>.
+The shipping labels will be downloaded together,
+and the shipments will immediately be registered with PostNL.
 </p>
 
 <h3 id="4_1_2">4.1.2. PostNL order overview</h3>
 <p>
-Open the PostNL app and go to the orders overview.  
-After opening an order, you will find the button 
-<span class="nice"><b>Print label & pre‑announce</b></span> at the top of the page.
-Click this button to download the label and pre‑announce the shipment to PostNL.
+Open the PostNL app and go to the order overview.
+After opening an order, you will find the
+<span class="nice"><b>Print label & register shipment</b></span> button at the top of the page.
+Click this button to download the shipping label and register the shipment with PostNL.
 </p>
 
 <p>
-You can also print labels and pre‑announce multiple shipments at once.
-Select the desired orders in the PostNL app orders overview and click 
-<span class="nice"><b>Print label & pre‑announce</b></span>.
-To download a label without pre‑announcing the shipment, click 
-<span class="nice"><b>Print label</b></span>.
+You can also print labels and register multiple orders with PostNL at the same time.
+Return to the PostNL app order overview and select the relevant orders.
+Then click <span class="nice"><b>Print label & register shipment</b></span>
+to download multiple shipping labels and register the shipments with PostNL.
+If you click <span class="nice"><b>Print label</b></span>,
+the shipping label will be downloaded without registering the shipment with PostNL.
 </p>
 
-<h3 id="4_1_3">4.1.3. Track & Trace information for the consumer</h3>
+<h3 id="4_1_3">4.1.3. Track & Trace information for customers</h3>
 <p>
-The PostNL app automatically adds the correct Track & Trace link to the “Shipping updates” email
-that Shopify sends once an order is <span class="nice"><b>fulfilled</b></span>.
+The PostNL app automatically adds the correct Track & Trace link to the shipping update email
+sent by Shopify when an order is marked as <span class="nice"><b>fulfilled</b></span>.
 </p>
-
 <p>
-It is important that, after generating the shipping label, you do <b>not manually</b> enter a 
-<span class="nice"><b>Tracking number</b></span> or 
-<span class="nice"><b>Carrier</b></span> when fulfilling the order.
-Leave these fields empty and click <span class="nice"><b>Fulfill item</b></span>  
-or click <span class="nice"><b>Mark as fulfilled</b></span> when selecting orders in the Shopify orders overview.
+It is therefore important that you do <b>not manually</b> enter a
+<span class="nice"><b>tracking number</b></span> or
+<span class="nice"><b>carrier</b></span> when fulfilling an order after creating the shipping label.
+Leave these fields empty and click <span class="nice"><b>Fulfill item</b></span>.
+Alternatively, select the order(s) in the Shopify order overview
+and click <span class="nice"><b>Mark as fulfilled</b></span>.
 </p>
-
 
 <h2 id="4_2">4.2. Shipping labels for worldwide orders</h2>
 <p>
-When printing labels for orders outside the EU, note that three documents will be downloaded automatically.
-Make sure to print all three:
+Want to print shipping labels for an order outside the EU?
+Please note that three documents will automatically be downloaded.
+Make sure you print all three documents:
 <ol>
-    <li>The shipping label</li>
-    <li>The CN23 form</li>
-    <li>The CP71 form</li>
+<li>The shipping label</li>
+<li>The CN23 form</li>
+<li>The CP71 form</li>
 </ol>
 </p>
-
 <p>
-<b>Note:</b> For shipments outside the EU, the weight, country of origin and HS code must be filled in for all products.  
+<b>Important:</b> for shipments outside the EU,
+the weight, country of origin and HS code must be entered for the products.
 See section 3.6.
 </p>
 
-
-<h2 id="4_3">4.3. Adjusting an individual shipment</h2>
+<h3>Product descriptions on international shipping labels</h3>
 <p>
-If you want to send an order using a different shipping method than the one defined in the Default export settings,  
-you can adjust this within the PostNL app.
-Open the desired order in the PostNL app.  
-In the section <span class="nice">Change shipping method or number of parcels</span>  
-you can modify the number of parcels or change the shipping method.
+For international shipments, you can choose which product description is used on the shipping label.
+You can configure this using the <b>Description on label</b> setting.
+There are three options:
+</p>
+
+<img class="center-image" alt="Description on label setting" src="media/A_LabelBeschrijving.png">
+
+<ul>
+<li><b>Title:</b> The product title is used as the description. This is the default setting.</li>
+<li><b>Category:</b> The product category is used as the description. This is useful when the product title does not clearly indicate what type of product it is.</li>
+<li><b>Metafield:</b> You can enter a custom description for each product using the <b>Label Description</b> metafield.</li>
+</ul>
+
+<p>
+If you select <b>Metafield</b>, you need to enter the desired description for each product.
+To do this, open a product in Shopify and go to the <b>Product metafields</b> section.
+Here you will find the <b>Label Description</b> field,
+where you can enter a suitable description for international shipments.
+</p>
+
+<img class="center-image" alt="Label Description metafield in the product settings" src="media/A_Metaveld.png">
+
+<p>
+We recommend using a clear, general product description that accurately identifies the product.
+This reduces the risk of customs delays caused by unclear or commercial product descriptions.
+</p>
+
+<h2 id="4_3">4.3. Modifying an individual shipment</h2>
+<p>
+If you want to ship an order using a different shipping method
+from the one configured in the default export settings,
+you can change this in the PostNL app.
+Open the PostNL app and select the relevant order.
+In the <span class="nice">Change shipping method or number of parcels</span> section,
+you can change the number of parcels or select a different shipping method.
 </p>
 
 <p>
-Change the <b>number of parcels</b> if the content of a single order is too large or too heavy to ship as one parcel.  
-Select the number of parcels and click <span class="nice">Change & print</span>.
+Change the <b>number of parcels</b> if the contents of an order are too large or too heavy
+to be shipped as a single parcel.
+Select the required number of parcels and click
+<span class="nice">Change & print</span>.
 </p>
 
 <p>
-Do you want to apply a <b>different shipping method</b> for this specific order?  
-Select the desired option.  
-If you choose a method with increased liability, enter the insured value.  
+Want to use a <b>different shipping method</b> for this particular order?
+Select the desired shipping option.
+If you choose a shipping option with increased liability,
+also select the amount for which you want to insure the shipment.
 Then click <span class="nice">Change & print</span>.
 </p>
 
 <p>
-<b>Note:</b> If your customer chose to have the parcel delivered to a PostNL pick‑up point,  
-do not change the shipping method to a home‑delivery method.  
-Likewise, if the customer chose home delivery, do not change the method to pick‑up at a PostNL point.
+<b>Important:</b> if your customer has selected delivery to a PostNL pickup location,
+do not change the shipment to a shipping method intended for home delivery.
+Likewise, if your customer has selected home delivery,
+do not change the shipping method to pickup at a PostNL location.
 </p>
 
-
-<h3 id="4_3_1">4.3.1. Letterbox parcel</h3>
+<h3 id="4_3_1">4.3.1. Mailbox parcel</h3>
 <p>
-Does the shipment fit through the letterbox (38 x 26.5 x 3.2 cm) and does it weigh no more than 2 kg?  
-Then it is recommended to send the order as a letterbox parcel.  
-Change the shipping option to <b>NL‑NL: Letterbox parcel</b>  
+Does the shipment fit through a letterbox (38 x 26.5 x 3.2 cm)
+and weigh no more than 2 kg?
+If so, we recommend sending the order as a mailbox parcel.
+Change the shipping option to <b>NL-NL: Mailbox parcel</b>
 and click <span class="nice">Change & print</span>.
 </p>
 
@@ -542,202 +575,208 @@ and click <span class="nice">Change & print</span>.
 
 <h3 id="4_3_2">4.3.2. Emailing a return label</h3>
 <p>
-Has your customer received the order but wants to return it?  
-You can easily email the return label to the customer,  
-or share a barcode so the customer can have the return label printed at a PostNL point.
+Has your customer received their order and would they like to return it?
+You can easily email a return label to your customer.
+Alternatively, you can send a barcode that allows your customer
+to have the return label printed at a PostNL location.
 </p>
-
 <p>
-We recommend creating a return shipment via the <b>PostNL app Orders overview</b>.
-Open the order and click <span class="nice">Send return label</span> in the top‑right corner.  
+We recommend creating return shipments through the <b>PostNL order overview</b>.
+Open the order and click <span class="nice">Send return label</span> in the top-right corner.
 You then have two options:
 <ol>
-    <li><b>Email the return label to the customer:</b>  
-        The label is emailed directly to the customer, who must print it themselves.</li>
-    <li><b>Email a barcode to the customer (smart return):</b>  
-        The customer receives a barcode that can be scanned at a PostNL service point  
-        to have the return label printed — ideal for customers without a printer.</li>
+<li><b>Email the return label to the customer:</b> The return label is emailed directly to the customer. The customer must print the label themselves.</li>
+<li><b>Email a barcode to the customer (smart return):</b> The customer receives a barcode that can be used to print a return label at a PostNL location. This is ideal for customers who do not have a printer at home.</li>
 </ol>
 </p>
 
 <img class='center-large-image' alt="" src="A_Retouremail.jpg">
+
 <h1 id="5">5. Support</h1>
 <a title="5" name="Support"></a>
 <p>
-For questions and/or comments about the Shopify plug‑in, you can contact Channel Integrations,  
-formerly Digital Customer Support.  
-Create a support case directly via the PostNL 
-<a href="https://developer.postnl.nl/support/form/">Developer’s Portal</a>.
+If you have any questions or feedback about the Shopify app,
+please contact Channel Integrations, formerly Digital Customer Support.
+You can submit a support request directly through the
+<a href="https://developer.postnl.nl/support/form/">PostNL Developer Portal</a>.
 </p>
 
-<h1 id="6">6. Attachments – Error codes</h1>
+<h1 id="6">6. Appendix - Error codes</h1>
 <p>
-Sometimes a specific functionality does not work because certain information is missing  
-in the settings. Below you will find the most common error codes and their explanations.
+Certain features may not work correctly if required information is missing from the settings.
+Below you will find the most common error messages and their possible causes.
 </p>
 
 <h2 id="6_1">6.1. General</h2>
 <p>
-<b>Shipping method not recognized by the app. Export the shipment on the order detail page:</b>  
-No shipping method was selected for this order.  
-Check whether the <span class="nice">Default export settings</span> have been saved correctly,  
-or open the order in the PostNL app and adjust the shipping method under  
+<b>Shipping method was not recognised by the app. Export the shipment from the order details page:</b>
+No shipping method has been selected for this order.
+Check whether the <span class="nice">Default export settings</span> have been saved correctly.
+Alternatively, open the order in the PostNL app and change the shipping method under
 <span class="nice">Change shipping method or number of parcels</span>.
 </p>
 
 <p>
-<b>No labels will be printed; there is likely an issue with your settings:</b>  
-Usually appears together with the error above.  
-This means a label cannot be generated because required information is missing,  
-often under <span class="nice">Default export settings</span>.
+<b>No labels will be printed. There may be an issue with your settings:</b>
+This error usually occurs together with the previous error.
+It means that a label cannot be printed because required information is missing from the settings,
+often in the <span class="nice">Default export settings</span>.
 </p>
 
 <p>
-<b>No export settings found for the shipping method. Add them under Settings:</b>  
-A reminder that some required settings have not yet been configured.
+<b>No export settings found for the shipping method. Complete the settings:</b>
+This is a general message reminding the merchant that some required settings have not yet been configured.
 </p>
 
 <p>
-<b>API key is not valid:</b>  
-The entered API key is invalid or incorrect.  
-The merchant should verify and re‑enter their API key.
+<b>API key is invalid:</b>
+The API key entered is invalid or incorrect.
+Check your API key and enter it again.
 </p>
 
 <p>
-<b>For the Netherlands, the insurance limit is €5500.00 — please comply:</b>  
-The insured value entered for a shipment with increased liability exceeds the allowed limit.
+<b>For the Netherlands, the insurance limit is EUR 5,500.00. Please do not exceed this amount:</b>
+The insured amount entered for an increased liability shipment within the Netherlands is too high.
 </p>
 
 <p>
-<b>For Belgium, the insurance limit is €500.00 — please comply:</b>  
-The insured value entered for a shipment with increased liability exceeds the allowed limit in Belgium.
+<b>For Belgium, the insurance limit is EUR 500.00. Please do not exceed this amount:</b>
+The insured amount entered for an increased liability shipment within Belgium is too high.
 </p>
 
-<h2 id="6_2">6.2. Pick‑up (3_ _)</h2>
+<h2 id="6_2">6.2. Pick-up (3_ _)</h2>
 <p>
-    <b>310 – No pick‑up locations found:</b><br>
-    When the customer chooses to pick up the parcel at a PostNL point, they must select a PostNL pick‑up point  
-    on the Thank‑you page.  
-    This message indicates that no PostNL point was found.  
-    Ask the customer to check their postal code and search again for a PostNL point.
+<b>310 - No pickup locations found:</b>
+When a customer chooses delivery to a PostNL pickup location,
+they must select a PostNL location on the Thank you page.
+This message indicates that no pickup location could be found.
+Ask the customer to check their postal code and search for a PostNL location again.
 </p>
 
 <p>
-    <b>320 – No pick‑up location selected for this order:</b><br>
-    The customer will receive a reminder email 30 minutes after placing the order  
-    to select a PostNL pick‑up point.
+<b>320 - No pickup location selected for this order:</b>
+The customer will receive a reminder email 30 minutes after placing the order,
+asking them to select a PostNL pickup location.
 </p>
-
 
 <h2 id="6_3">6.3. Return (4_ _)</h2>
 <p>
-    <b>410 – Cannot create return shipment for this order:</b><br>
-    The country from which the return shipment originates is not valid for return shipments.
+<b>410 - Cannot create a return shipment for this order:</b>
+The country from which the return shipment originates is not supported for returns.
 </p>
 
 <p>
-    <b>420 – Cannot create return shipment for this order:</b><br>
-    The destination country of the return shipment is not valid for return shipments.
+<b>420 - Cannot create a return shipment for this order:</b>
+The destination country of the return shipment is not supported for returns.
 </p>
 
 <p>
-    <b>430 – A return label cannot be requested when no outbound shipment exists for this order:</b><br>
-    If an order has no assigned shipping method, no return label can be created.  
-    A shipping method must be selected first.
+<b>430 - A return label cannot be requested if no outbound shipment has been created for this order:</b>
+A return label cannot be sent for an order without an assigned shipping method.
+A shipping method must first be selected.
 </p>
 
 <p>
-    <b>440 – No email address found for this order:</b><br>
-    Shopify did not provide an email address for the customer, so the return label cannot be sent.
+<b>440 - No email address is available for this order:</b>
+No email address was found for this order in Shopify,
+so the return label cannot be emailed to the customer.
 </p>
 
 <p>
-    <b>450 – The reply number (NL) or street (BE) is required to create a return shipment:</b><br>
-    The reply number or street name for the return address is missing in the settings.
+<b>450 - A business reply number (NL) or street name (BE) is required to create return shipments:</b>
+The business reply number or street name is missing from the return address settings.
 </p>
-
 
 <h2 id="6_4">6.4. Validation of product codes (5_ _)</h2>
 <p>
-    <b>510 – No export settings found for the shipping rate. Add them under Settings:</b><br>
-    There is no <span class="nice">Default export setting</span> configured for this shipping rate.  
-    A default export setting must be selected before labels can be downloaded.  
-    Alternatively, open the order in the PostNL app and adjust the shipping method under  
-    <span class="nice">Change shipping method or number of parcels</span>.
+<b>510 - No export settings found for the shipping rate. Complete the settings:</b>
+No <span class="nice">default export setting</span> has been configured for this shipping rate.
+You must select a default export setting before shipping labels can be downloaded.
+Alternatively, open the order in the PostNL app and change the shipping method under
+<span class="nice">Change shipping method or number of parcels</span>.
 </p>
 
 <p>
-    <b>520 – The shipping rate is not configured to ship with PostNL:</b><br>
-    The merchant chose not to use a PostNL shipping method for this shipping rate.
+<b>520 - The shipping rate is not configured to use PostNL:</b>
+The merchant has chosen not to use a PostNL shipping method for this shipping rate.
 </p>
-
 
 <h2 id="6_5">6.5. Request (6_ _)</h2>
 <p>
-    <b>600 – General errors not specifically captured:</b>
-    <ul>
-        <li>An issue occurred while saving.</li>
-        <li>An issue occurred while generating the label(s).</li>
-        <li>An issue occurred while printing the label(s).</li>
-        <li>An issue occurred while requesting a return label.</li>
-        <li>An issue occurred while creating a draft.</li>
-    </ul>
+<b>600 - General errors that are not handled separately:</b>
+<ul>
+<li>An error occurred while saving.</li>
+<li>An error occurred while generating the label(s).</li>
+<li>An error occurred while printing the label(s).</li>
+<li>An error occurred while requesting a return label.</li>
+<li>An error occurred while creating a draft.</li>
+</ul>
 </p>
 
 <p>
-    <b>610 – PostNL returned a general error:</b><br>
-    The error message returned by PostNL will be shown here.
+<b>610 - PostNL returned a general error:</b>
+This error displays the error message received from PostNL.
 </p>
 
 <p>
-    <b>620 – PostNL returned an error when generating the label:</b><br>
-    The specific error message from PostNL will be shown here.
+<b>620 - PostNL returned an error while creating the label:</b>
+This error displays the error message received from PostNL.
 </p>
 
-<i>
-<p>
-    <span class="nice"><b>Example:</b></span>
+<i><p>
+<span class="nice">
+<b>Example:</b>
 </p>
 <p>
-    <b>620: Countries in receiver and sender address not allowed together for this product.</b>
+<b>620: Countries in receiver and sender address not allowed together for this product.</b>
 </p>
 <p>
-    When creating an additional parcel, a shipping option must be selected.  
-    If the merchant is located in Belgium and selects an NL‑NL shipping option, the request will fail.  
-    The same applies if a Dutch merchant selects a BE‑BE shipping method.  
-    Always ensure that the first part of the shipping method (BE‑BE, NL‑NL, BE‑NL, NL‑BE)  
-    represents the country where the webshop is located,  
-    and the second part represents the destination country.
-</p>
-</i>
-
+When creating an additional parcel, you must select a shipping option.
+For example, if the online store is based in Belgium,
+a shipping option intended for NL-NL shipments cannot be used.
+The same applies to a store based in the Netherlands selecting a BE-BE shipping method.
+Always make sure that the first part of the shipping method code
+(BE-BE, NL-NL, BE-NL, NL-BE) matches the country where the online store is based,
+and that the second part matches the destination country.
+</span>
+</p></i>
 
 <h2 id="6_6">6.6. Barcodes (7_ _)</h2>
 <p>
-    <b>710 – Cannot create barcode:</b><br>
-    A barcode could not be generated for shipments within the Netherlands or Belgium.  
-    This may be caused by an incorrect customer number or customer code.
+<b>710 - Cannot generate barcode:</b>
+A barcode could not be generated for a shipment within the Netherlands or Belgium.
+This may be caused by an incorrect customer number or customer code.
 </p>
 
 <p>
-    <b>720 – Cannot create international barcode:</b><br>
-    A barcode could not be generated for shipments within the EU or outside the EU.
+<b>720 - Cannot generate international barcode:</b>
+A barcode could not be generated for a shipment within or outside the EU.
 </p>
-
 
 <h2 id="6_7">6.7. Cover (8_ _)</h2>
 <p>
-    <b>810 – Enter a value to insure the alternative shipment:</b><br>
-    An insured value could not be created because the amount was not provided.
+<b>810 - Enter an amount to insure the alternative shipment:</b>
+An insured amount could not be assigned to this shipment because no amount was entered.
 </p>
-
 
 <h2 id="6_8">6.8. International (9_ _)</h2>
 <p>
-    <b>910 – There must be a minimum of 1 order line and a maximum of 5 order lines in the order:</b><br>
-    For an international shipment, the order must contain at least 1 and no more than 5 order lines.  
-    Each line represents one product, although each line may contain multiple units of that product.
-
+<b>910 - The order must contain at least 1 order line and no more than 5 order lines:</b>
+An international shipment must contain a minimum of 1 and a maximum of 5 order lines.
+Each order line represents one product.
+An order line may contain multiple units of the same product.
 </p>
 
-
+ </div>
+ </section>
+ <footer class="site-footer">
+ <section class="page-footer col-xs-8 col-xs-offset-4 col-lg-9 col-lg-offset-3">
+ <span class="site-footer-owner">
+ <img height="80" class="postnl_footer_logo" alt="PostNL logo" src="media/PostNL-logo.png"/>
+ </span>
+ </section>
+ </footer>
+ </div>
+</div>
+</body>
+</html>
